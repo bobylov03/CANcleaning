@@ -44,6 +44,8 @@ h1, h2, h3, h4, h5 {
     line-height: 1.2;
     margin-bottom: 1rem;
     letter-spacing: -0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 h1 {
@@ -61,6 +63,8 @@ h3 {
 p {
     margin-bottom: 1.2rem;
     font-size: 1.05rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 a {
@@ -92,6 +96,8 @@ ul {
     letter-spacing: 0.5px;
     text-transform: uppercase;
     font-family: 'Roboto Condensed', sans-serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .btn-primary {
@@ -126,6 +132,8 @@ ul {
     position: relative;
     text-transform: uppercase;
     letter-spacing: 1px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .section-title::after {
@@ -153,6 +161,8 @@ ul {
     margin-bottom: 0.5rem;
     position: relative;
     display: inline-block;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .motto-line {
@@ -259,6 +269,8 @@ ul {
     font-size: 1.8rem;
     margin-bottom: 0;
     color: var(--primary-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .full-name {
@@ -268,6 +280,8 @@ ul {
     margin-top: -5px;
     letter-spacing: 1.2px;
     text-transform: uppercase;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .nav-links {
@@ -284,6 +298,8 @@ ul {
     font-size: 0.95rem;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .nav-link::after {
@@ -330,6 +346,8 @@ ul {
     transition: var(--transition);
     font-size: 0.9rem;
     color: var(--gray-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .language-toggle:hover {
@@ -375,6 +393,8 @@ ul {
     color: var(--gray-color);
     font-size: 0.9rem;
     border-bottom: 1px solid var(--light-gray);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .lang-option:last-child {
@@ -434,6 +454,7 @@ ul {
 
 .hero-text {
     flex: 1.2;
+    width: 100%;
 }
 
 .hero .motto {
@@ -441,6 +462,8 @@ ul {
     color: white;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
     margin-bottom: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero .motto-line {
@@ -452,6 +475,8 @@ ul {
     color: var(--primary-color);
     margin-bottom: 1.5rem;
     line-height: 1.1;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero-subtitle {
@@ -459,12 +484,16 @@ ul {
     color: var(--gray-color);
     margin-bottom: 1.8rem;
     line-height: 1.6;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero-description {
     font-size: 1.1rem;
     margin-bottom: 2.5rem;
     color: var(--dark-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero-info {
@@ -476,6 +505,8 @@ ul {
     background-color: rgba(255, 255, 255, 0.9);
     border-radius: var(--border-radius);
     border-left: 4px solid var(--accent-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .info-item {
@@ -484,6 +515,8 @@ ul {
     gap: 12px;
     font-weight: 600;
     color: var(--primary-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .info-item i {
@@ -541,6 +574,8 @@ ul {
     font-weight: 600;
     max-width: 90%;
     line-height: 1.4;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* About Section */
@@ -557,6 +592,7 @@ ul {
 
 .about-text {
     flex: 1;
+    width: 100%;
 }
 
 .about-intro {
@@ -564,12 +600,16 @@ ul {
     color: var(--primary-color);
     margin-bottom: 1.8rem;
     line-height: 1.5;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .about-desc {
     font-size: 1.1rem;
     margin-bottom: 2rem;
     color: var(--gray-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .about-list {
@@ -587,6 +627,8 @@ ul {
     border-radius: var(--border-radius-sm);
     border-left: 3px solid var(--accent-color);
     transition: var(--transition);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .about-list li:hover {
@@ -609,11 +651,15 @@ ul {
     background-color: var(--light-color);
     border-radius: var(--border-radius);
     border-left: 4px solid var(--secondary-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .about-approach {
     color: var(--gray-color);
     font-style: italic;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .about-image {
@@ -641,6 +687,8 @@ ul {
     border-top: 5px solid var(--accent-color);
     position: relative;
     overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .service-card::before {
@@ -675,12 +723,16 @@ ul {
     font-size: 1.6rem;
     color: var(--dark-color);
     margin-bottom: 18px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .service-desc {
     color: var(--gray-color);
     margin-bottom: 25px;
     line-height: 1.6;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .service-list {
@@ -694,6 +746,8 @@ ul {
     gap: 10px;
     padding: 8px 0;
     border-bottom: 1px dashed var(--light-gray);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .service-list li:last-child {
@@ -731,6 +785,8 @@ ul {
     box-shadow: var(--shadow);
     position: relative;
     border: 1px solid var(--light-gray);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .process-step::before {
@@ -760,11 +816,15 @@ ul {
     margin: 20px 0 15px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .step-desc {
     color: var(--gray-color);
     line-height: 1.5;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* Why Us Section */
@@ -780,6 +840,7 @@ ul {
 
 .why-text {
     flex: 1;
+    width: 100%;
 }
 
 .why-list {
@@ -798,6 +859,8 @@ ul {
     border-radius: var(--border-radius-sm);
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
     transition: var(--transition);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .why-list li:hover {
@@ -817,6 +880,8 @@ ul {
     margin-bottom: 25px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .clients-grid {
@@ -834,6 +899,8 @@ ul {
     transition: var(--transition);
     border: 1px solid var(--light-gray);
     color: var(--gray-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .client-item:hover {
@@ -871,6 +938,8 @@ ul {
     font-size: 1.2rem;
     color: var(--dark-color);
     font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .geo-cities {
@@ -891,6 +960,8 @@ ul {
     border: 2px solid transparent;
     position: relative;
     overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .city-item:hover {
@@ -918,6 +989,8 @@ ul {
     margin-bottom: 50px;
     color: var(--dark-color);
     font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .confidentiality-list {
@@ -933,6 +1006,8 @@ ul {
     box-shadow: var(--shadow);
     transition: var(--transition);
     border: 1px solid var(--light-gray);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .confidentiality-item:hover {
@@ -971,6 +1046,7 @@ ul {
 
 .contact-text {
     flex: 1;
+    width: 100%;
 }
 
 .contact .motto {
@@ -978,6 +1054,8 @@ ul {
     color: white;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
     margin-bottom: 1.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .contact .motto-line {
@@ -990,6 +1068,8 @@ ul {
     margin-bottom: 40px;
     line-height: 1.4;
     color: white;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .contact-info {
@@ -1006,6 +1086,8 @@ ul {
     font-weight: 500;
     color: white;
     font-size: 1.1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .contact-item i {
@@ -1024,6 +1106,8 @@ ul {
     backdrop-filter: blur(10px);
     position: relative;
     overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .whatsapp-container::before {
@@ -1054,6 +1138,8 @@ ul {
     color: white;
     margin: 0;
     font-size: 1.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .whatsapp-description {
@@ -1061,6 +1147,8 @@ ul {
     margin-bottom: 25px;
     font-size: 1.05rem;
     line-height: 1.6;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .whatsapp-btn {
@@ -1081,6 +1169,9 @@ ul {
     box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
     position: relative;
     overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
 }
 
 .whatsapp-btn::after {
@@ -1120,6 +1211,8 @@ ul {
     align-items: center;
     gap: 8px;
     margin: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .whatsapp-note i {
@@ -1133,6 +1226,8 @@ ul {
     border-radius: var(--border-radius);
     padding: 40px;
     box-shadow: var(--shadow-heavy);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .selector-header {
@@ -1144,12 +1239,16 @@ ul {
     color: var(--primary-color);
     font-size: 1.8rem;
     margin-bottom: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .selector-header p {
     color: var(--gray-color);
     font-size: 1.1rem;
     margin: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .situation-buttons {
@@ -1174,6 +1273,8 @@ ul {
     min-height: 130px;
     position: relative;
     overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .situation-btn::before {
@@ -1216,6 +1317,9 @@ ul {
     margin-bottom: 8px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
 }
 
 .situation-btn p {
@@ -1223,6 +1327,9 @@ ul {
     color: var(--gray-color);
     margin: 0;
     line-height: 1.4;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
 }
 
 .situation-btn:hover {
@@ -1282,12 +1389,16 @@ ul {
     color: var(--primary-color);
     margin: 0 0 5px 0;
     font-size: 1.1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .info-card p {
     color: var(--gray-color);
     margin: 0;
     font-size: 0.95rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* Footer - Updated */
@@ -1318,17 +1429,23 @@ ul {
 .footer .logo-text h2 {
     color: white;
     font-size: 2.2rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .footer .full-name {
     color: var(--accent-color);
     font-size: 0.9rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .footer .motto {
     font-size: 1.8rem;
     color: white;
     margin: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .footer-info {
@@ -1347,6 +1464,8 @@ ul {
     transition: var(--transition);
     color: rgba(255, 255, 255, 0.8);
     font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .footer-links a:hover {
@@ -1360,6 +1479,8 @@ ul {
     gap: 12px;
     margin-bottom: 18px;
     color: rgba(255, 255, 255, 0.8);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .footer-contact i {
@@ -1390,6 +1511,9 @@ ul {
     color: rgba(255, 255, 255, 0.7);
     font-size: 0.95rem;
     margin: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    flex-wrap: wrap;
 }
 
 .footer-notice i {
@@ -1506,6 +1630,8 @@ ul {
         padding: 18px 0;
         border-bottom: 1px solid var(--light-gray);
         width: 100%;
+        font-size: 1.1rem;
+        text-align: center;
     }
     
     .nav-link:last-child {
@@ -1517,42 +1643,113 @@ ul {
     }
     
     .hero {
-        padding: 160px 0 70px;
+        padding: 150px 0 70px;
     }
     
     .hero .motto {
-        font-size: 2.4rem;
+        font-size: 2.2rem;
+        line-height: 1.1;
     }
     
     .hero-title {
-        font-size: 1.9rem;
+        font-size: 1.8rem;
+        line-height: 1.2;
     }
     
     .hero-subtitle {
         font-size: 1.1rem;
+        line-height: 1.5;
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 15px;
+        border-radius: var(--border-radius-sm);
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.5;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 12px 15px;
+        border-radius: var(--border-radius-sm);
+        margin-bottom: 2rem;
+        font-weight: 600;
     }
     
     .hero-buttons {
         flex-direction: column;
         align-items: stretch;
+        gap: 15px;
+    }
+    
+    .btn {
+        width: 100%;
+        padding: 16px 24px;
+        font-size: 1.1rem;
     }
     
     .section-title {
         font-size: 1.6rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .motto {
+        font-size: 2.2rem;
+        line-height: 1.1;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .service-card {
+        padding: 30px 25px;
+    }
+    
+    .service-title {
+        font-size: 1.4rem;
     }
     
     .process-steps {
         flex-direction: column;
         align-items: center;
+        gap: 50px;
     }
     
     .process-step {
         max-width: 100%;
         width: 100%;
+        min-width: unset;
+        padding: 50px 30px 40px;
+    }
+    
+    .step-title {
+        font-size: 1.4rem;
     }
     
     .contact .motto {
-        font-size: 2rem;
+        font-size: 1.8rem;
+        line-height: 1.1;
+    }
+    
+    .contact-intro {
+        font-size: 1.2rem;
+        line-height: 1.3;
+        background-color: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        border-radius: var(--border-radius-sm);
+    }
+    
+    .contact-item {
+        font-size: 1rem;
+        flex-wrap: wrap;
+        background-color: rgba(255, 255, 255, 0.05);
+        padding: 12px 15px;
+        border-radius: var(--border-radius-sm);
+    }
+    
+    .contact-item i {
+        font-size: 1.3rem;
     }
     
     .footer-content {
@@ -1565,17 +1762,29 @@ ul {
         align-items: center;
     }
     
+    .footer .logo {
+        align-items: center;
+    }
+    
+    .footer .motto {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    
     .footer-info {
         justify-content: center;
         gap: 40px;
+        width: 100%;
     }
     
     .footer-links {
         align-items: center;
+        width: 100%;
     }
     
     .footer-contact {
         text-align: center;
+        width: 100%;
     }
     
     .footer-contact p {
@@ -1586,71 +1795,115 @@ ul {
         grid-template-columns: 1fr;
     }
     
+    .situation-btn {
+        min-height: 120px;
+        padding: 20px 15px;
+    }
+    
+    .situation-btn span {
+        font-size: 1.1rem;
+    }
+    
     .selector-info {
         grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .info-card {
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+    
+    .whatsapp-container {
+        padding: 25px 20px;
+        margin-top: 30px;
+        background: linear-gradient(135deg, rgba(37, 211, 102, 0.15) 0%, rgba(18, 140, 126, 0.15) 100%);
     }
     
     .whatsapp-btn {
         font-size: 1rem;
         padding: 18px 25px;
+        flex-direction: column;
+        gap: 10px;
     }
     
     .whatsapp-header h3 {
         font-size: 1.3rem;
     }
-}
-
-@media (max-width: 576px) {
-    .container {
-        padding: 0 15px;
-    }
     
-    .logo-can {
-        padding: 8px;
-    }
-    
-    .can-letter {
-        width: 30px;
-        height: 30px;
-        font-size: 1.3rem;
-    }
-    
-    .logo-text h1 {
-        font-size: 1.5rem;
-    }
-    
-    .hero .motto {
-        font-size: 2rem;
-    }
-    
-    .hero-title {
-        font-size: 1.7rem;
-    }
-    
-    .hero-subtitle {
+    .whatsapp-description {
         font-size: 1rem;
     }
     
-    .section-title {
-        font-size: 1.5rem;
-    }
-    
     .image-placeholder {
-        height: 280px;
+        height: 250px;
         padding: 20px;
     }
     
     .image-placeholder i {
-        font-size: 3.5rem;
+        font-size: 3rem;
+        margin-bottom: 15px;
     }
     
-    .btn {
-        padding: 12px 24px;
-        font-size: 0.95rem;
+    .image-placeholder p {
+        font-size: 1.1rem;
     }
     
-    .services-grid {
+    .about-intro {
+        font-size: 1.2rem;
+        line-height: 1.4;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 15px;
+        border-radius: var(--border-radius-sm);
+    }
+    
+    .about-desc, .about-mission {
+        font-size: 1rem;
+    }
+    
+    .about-list li {
+        padding: 15px;
+        font-size: 1rem;
+    }
+    
+    .why-list li {
+        padding: 15px;
+        font-size: 1rem;
+    }
+    
+    .clients-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 12px;
+    }
+    
+    .client-item {
+        padding: 15px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .geo-cities {
+        gap: 12px;
+    }
+    
+    .city-item {
+        padding: 15px 20px;
+        font-size: 0.9rem;
+        flex: 1;
+        min-width: 45%;
+    }
+    
+    .confidentiality-list {
         grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .confidentiality-item {
+        padding: 30px 20px;
+    }
+    
+    .confidentiality-item .conf-icon {
+        font-size: 2.5rem;
     }
     
     .language-toggle {
@@ -1662,20 +1915,292 @@ ul {
         min-width: 20px;
     }
     
-    .contact .motto {
+    .service-selector {
+        padding: 25px 20px;
+    }
+    
+    .selector-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .selector-header p {
+        font-size: 1rem;
+    }
+    
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 12px;
+    }
+    
+    .logo-can {
+        padding: 8px;
+    }
+    
+    .can-letter {
+        width: 28px;
+        height: 28px;
+        font-size: 1.1rem;
+    }
+    
+    .logo-text h1 {
+        font-size: 1.3rem;
+    }
+    
+    .full-name {
+        font-size: 0.7rem;
+    }
+    
+    .hero {
+        padding: 130px 0 50px;
+    }
+    
+    .hero .motto {
         font-size: 1.8rem;
     }
     
+    .hero-title {
+        font-size: 1.6rem;
+        line-height: 1.3;
+        padding: 0 5px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        line-height: 1.4;
+        padding: 12px;
+    }
+    
+    .hero-description {
+        font-size: 0.95rem;
+        line-height: 1.4;
+        padding: 10px 12px;
+    }
+    
+    .hero-info {
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    .info-item {
+        font-size: 0.9rem;
+        flex-wrap: wrap;
+    }
+    
+    .section-title {
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+    }
+    
     .motto {
-        font-size: 2.2rem;
+        font-size: 1.8rem;
+    }
+    
+    .image-placeholder {
+        height: 220px;
+        padding: 15px;
+    }
+    
+    .image-placeholder i {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+    
+    .image-placeholder p {
+        font-size: 1rem;
+    }
+    
+    .btn {
+        padding: 14px 20px;
+        font-size: 0.95rem;
+    }
+    
+    .about, .services, .process, .why-us, .geography, .confidentiality, .contact {
+        padding: 60px 0;
+    }
+    
+    .about-intro {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+    
+    .about-list li {
+        padding: 12px 10px;
+        font-size: 0.9rem;
+        gap: 10px;
+    }
+    
+    .about-list i {
+        font-size: 1.1rem;
+    }
+    
+    .service-card {
+        padding: 25px 20px;
+    }
+    
+    .service-icon {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .service-title {
+        font-size: 1.3rem;
+    }
+    
+    .service-desc {
+        font-size: 0.95rem;
+    }
+    
+    .process-step {
+        padding: 45px 25px 35px;
+    }
+    
+    .step-title {
+        font-size: 1.2rem;
+    }
+    
+    .step-desc {
+        font-size: 0.95rem;
+    }
+    
+    .why-list li {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+        gap: 10px;
+    }
+    
+    .why-list i {
+        font-size: 1.1rem;
+    }
+    
+    .clients-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .client-item {
+        padding: 12px 8px;
+        font-size: 0.85rem;
+    }
+    
+    .geo-text p {
+        font-size: 1rem;
+    }
+    
+    .geo-cities {
+        gap: 10px;
+    }
+    
+    .city-item {
+        padding: 12px 15px;
+        font-size: 0.85rem;
+        flex: 1;
+        min-width: 45%;
+    }
+    
+    .confidentiality-text {
+        font-size: 1rem;
+    }
+    
+    .confidentiality-item {
+        padding: 25px 15px;
+    }
+    
+    .confidentiality-item .conf-icon {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+    
+    .contact .motto {
+        font-size: 1.6rem;
+    }
+    
+    .contact-intro {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        padding: 12px;
+    }
+    
+    .contact-info {
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .contact-item {
+        font-size: 0.95rem;
+        gap: 12px;
+        padding: 10px 12px;
+    }
+    
+    .contact-item i {
+        font-size: 1.1rem;
     }
     
     .whatsapp-container {
-        padding: 25px 20px;
+        padding: 20px 15px;
+        margin-top: 20px;
+    }
+    
+    .whatsapp-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .whatsapp-header i {
+        font-size: 2rem;
+    }
+    
+    .whatsapp-header h3 {
+        font-size: 1.2rem;
+    }
+    
+    .whatsapp-description {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    
+    .whatsapp-btn {
+        padding: 16px 20px;
+        font-size: 0.9rem;
+        gap: 8px;
+    }
+    
+    .whatsapp-btn i {
+        font-size: 1.2rem;
+    }
+    
+    .whatsapp-note {
+        font-size: 0.85rem;
+        justify-content: center;
+        text-align: center;
+        flex-wrap: wrap;
     }
     
     .service-selector {
-        padding: 25px 20px;
+        padding: 20px 15px;
+    }
+    
+    .selector-header {
+        margin-bottom: 30px;
+    }
+    
+    .selector-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .selector-header p {
+        font-size: 0.95rem;
     }
     
     .situation-btn {
@@ -1683,112 +2208,214 @@ ul {
         padding: 15px 10px;
     }
     
+    .situation-btn i {
+        font-size: 1.7rem;
+        margin-bottom: 10px;
+    }
+    
     .situation-btn span {
         font-size: 1rem;
     }
     
-    .whatsapp-btn {
-        flex-direction: column;
-        gap: 8px;
-        padding: 15px 20px;
+    .situation-btn p {
+        font-size: 0.85rem;
     }
     
-    .whatsapp-btn span {
+    .selector-info {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+    
+    .info-card {
+        gap: 10px;
+    }
+    
+    .info-card i {
+        font-size: 1.7rem;
+        min-width: 35px;
+    }
+    
+    .info-card h4 {
+        font-size: 1rem;
+    }
+    
+    .info-card p {
+        font-size: 0.85rem;
+    }
+    
+    .footer {
+        padding: 50px 0 25px;
+    }
+    
+    .footer-content {
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+    
+    .footer-logo {
+        gap: 15px;
+    }
+    
+    .footer .logo-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .footer .full-name {
+        font-size: 0.8rem;
+    }
+    
+    .footer .motto {
+        font-size: 1.4rem;
+    }
+    
+    .footer-info {
+        gap: 30px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-links {
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .footer-contact {
         text-align: center;
     }
-}
-
-/* ========== ИСПРАВЛЕНИЕ ВЫЛЕЗАЮЩЕГО ТЕКСТА В HERO-СЕКЦИИ ========== */
-@media (max-width: 768px) {
-    .hero-title,
-    .hero-subtitle,
-    .hero-description {
-        word-break: break-word;
-        overflow-wrap: break-word;
-        hyphens: auto;
+    
+    .footer-contact p {
+        font-size: 0.9rem;
+        justify-content: center;
+        flex-wrap: wrap;
     }
     
-    /* Специально для предложения "We specialize in cleaning that others won't take on." */
-    .hero-description {
-        max-width: 100%;
-        white-space: normal;
-        overflow: visible;
+    .footer-bottom {
+        padding-top: 20px;
+        font-size: 0.85rem;
+        gap: 10px;
+    }
+    
+    .footer-notice {
+        font-size: 0.85rem;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .language-menu {
+        min-width: 100px;
+    }
+    
+    .lang-option {
+        padding: 10px 12px;
+        font-size: 0.85rem;
     }
 }
 
-/* ========== ИСПРАВЛЕНИЕ ЦВЕТА НА МОБИЛЬНЫХ ========== */
-@media (max-width: 768px) {
-    /* Улучшаем контраст в секции контактов */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+    
+    .about-intro {
+        font-size: 1rem;
+        padding: 10px;
+    }
+    
     .contact .motto {
-        color: white;
-        text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+        font-size: 1.5rem;
     }
     
     .contact-intro {
-        color: white;
-        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-    }
-    
-    .contact-item {
-        color: rgba(255, 255, 255, 0.95);
-    }
-    
-    .whatsapp-description {
-        color: rgba(255, 255, 255, 0.95);
-    }
-    
-    .whatsapp-note {
-        color: rgba(255, 255, 255, 0.8);
-    }
-    
-    /* Улучшаем видимость в hero секции */
-    .hero-subtitle {
-        color: var(--gray-color);
-        background-color: rgba(255, 255, 255, 0.9);
-        padding: 15px;
-        border-radius: var(--border-radius-sm);
-        margin-bottom: 1.5rem;
-    }
-    
-    .hero-description {
-        color: var(--dark-color);
-        font-weight: 600;
-    }
-}
-
-/* ========== МИКРО-ИСПРАВЛЕНИЯ ДЛЯ ЛУЧШЕГО ОТОБРАЖЕНИЯ ========== */
-@media (max-width: 768px) {
-    .hero-title {
-        line-height: 1.2;
-        margin-bottom: 1.2rem;
-    }
-    
-    .hero-subtitle {
-        line-height: 1.5;
-        margin-bottom: 1.2rem;
-    }
-    
-    .hero-description {
-        line-height: 1.5;
-        word-break: normal;
-        overflow-wrap: anywhere;
-    }
-    
-    .hero-info {
-        background-color: rgba(255, 255, 255, 0.95);
-        padding: 15px;
-    }
-    
-    .info-item {
-        flex-wrap: wrap;
-    }
-}
-
-/* ========== ДОПОЛНИТЕЛЬНОЕ ИСПРАВЛЕНИЕ ДЛЯ ОЧЕНЬ МАЛЕНЬКИХ ЭКРАНОВ ========== */
-@media (max-width: 576px) {
-    .hero-description {
         font-size: 1rem;
-        line-height: 1.4;
-        padding: 0 5px;
+        padding: 10px;
     }
+    
+    .situation-btn {
+        min-height: 100px;
+        padding: 12px 8px;
+    }
+    
+    .situation-btn span {
+        font-size: 0.9rem;
+    }
+    
+    .situation-btn p {
+        font-size: 0.8rem;
+    }
+    
+    .city-item {
+        min-width: 100%;
+        font-size: 0.8rem;
+        padding: 10px 15px;
+    }
+    
+    .footer .motto {
+        font-size: 1.3rem;
+    }
+    
+    .hero .motto {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+}
+
+/* ========== ИСПРАВЛЕНИЕ ДЛЯ ВСЕХ ЯЗЫКОВ ========== */
+/* Убеждаемся, что длинные слова в любом языке переносятся */
+* {
+    word-break: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    -moz-hyphens: auto;
+    -ms-hyphens: auto;
+}
+
+/* Особые настройки для длинного текста в hero секции */
+.hero-title,
+.hero-subtitle,
+.hero-description {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+/* Улучшаем читаемость длинного текста на мобильных */
+@media (max-width: 768px) {
+    .hero-subtitle,
+    .hero-description,
+    .about-intro,
+    .contact-intro {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+}
+
+/* Убираем горизонтальный скролл */
+body, .container, .hero-content, .about-content, .why-content, .contact-content {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Исправление для очень длинных слов в кнопках */
+.btn, .situation-btn span, .whatsapp-btn span {
+    white-space: normal;
+    line-height: 1.3;
+}
+
+/* Исправление для элементов с динамическим контентом */
+[data-key] {
+    display: inline-block;
+    max-width: 100%;
 }
