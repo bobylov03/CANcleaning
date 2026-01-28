@@ -1698,22 +1698,25 @@ ul {
     }
 }
 
-/* ========== ТОЛЬКО ИСПРАВЛЕНИЕ ВЫЛЕЗАЮЩЕГО ТЕКСТА ========== */
+/* ========== ИСПРАВЛЕНИЕ ВЫЛЕЗАЮЩЕГО ТЕКСТА В HERO-СЕКЦИИ ========== */
 @media (max-width: 768px) {
     .hero-title,
     .hero-subtitle,
-    .hero-description,
-    .hero-info,
-    .contact-intro,
-    .contact-item,
-    .whatsapp-description {
+    .hero-description {
         word-break: break-word;
         overflow-wrap: break-word;
         hyphens: auto;
     }
+    
+    /* Специально для предложения "We specialize in cleaning that others won't take on." */
+    .hero-description {
+        max-width: 100%;
+        white-space: normal;
+        overflow: visible;
+    }
 }
 
-/* ========== ТОЛЬКО ИСПРАВЛЕНИЕ ЦВЕТА НА МОБИЛЬНЫХ ========== */
+/* ========== ИСПРАВЛЕНИЕ ЦВЕТА НА МОБИЛЬНЫХ ========== */
 @media (max-width: 768px) {
     /* Улучшаем контраст в секции контактов */
     .contact .motto {
@@ -1753,7 +1756,7 @@ ul {
     }
 }
 
-/* ========== ФИНАЛЬНЫЕ МИКРО-ИСПРАВЛЕНИЯ ========== */
+/* ========== МИКРО-ИСПРАВЛЕНИЯ ДЛЯ ЛУЧШЕГО ОТОБРАЖЕНИЯ ========== */
 @media (max-width: 768px) {
     .hero-title {
         line-height: 1.2;
@@ -1767,6 +1770,8 @@ ul {
     
     .hero-description {
         line-height: 1.5;
+        word-break: normal;
+        overflow-wrap: anywhere;
     }
     
     .hero-info {
@@ -1776,5 +1781,14 @@ ul {
     
     .info-item {
         flex-wrap: wrap;
+    }
+}
+
+/* ========== ДОПОЛНИТЕЛЬНОЕ ИСПРАВЛЕНИЕ ДЛЯ ОЧЕНЬ МАЛЕНЬКИХ ЭКРАНОВ ========== */
+@media (max-width: 576px) {
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.4;
+        padding: 0 5px;
     }
 }
