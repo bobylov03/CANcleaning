@@ -981,7 +981,7 @@ ul {
 }
 
 .contact .motto-line {
-    background: linear-gradient(90deg, white, var(--accent-light);
+    background: linear-gradient(90deg, white, var(--accent-light));
 }
 
 .contact-intro {
@@ -1429,59 +1429,56 @@ ul {
     transform: translateY(-5px) scale(1.1);
 }
 
-/* ========== ТОЛЬКО ИСПРАВЛЕНИЯ ДЛЯ МОБИЛЬНЫХ ========== */
-@media (max-width: 768px) {
-    /* Исправляем текст в hero секции */
+/* Responsive Styles */
+@media (max-width: 1100px) {
+    .hero-content,
+    .about-content,
+    .why-content,
+    .contact-content {
+        flex-direction: column;
+    }
+    
+    .hero-image,
+    .about-image,
+    .why-image {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .hero::before {
+        width: 100%;
+        height: 40%;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        opacity: 0.8;
+    }
+    
+    .hero .motto {
+        font-size: 2.8rem;
+    }
+    
     .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
         font-size: 1.8rem;
-        line-height: 1.2;
-        word-wrap: break-word;
-        overflow-wrap: break-word;
     }
     
-    .hero-subtitle {
-        font-size: 1.1rem;
-        line-height: 1.5;
-        word-wrap: break-word;
-        overflow-wrap: break-word;
+    .services-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     }
     
-    .hero-description {
-        font-size: 1rem;
-        word-wrap: break-word;
-        overflow-wrap: break-word;
+    .contact .motto {
+        font-size: 2.4rem;
     }
     
-    /* Исправляем цвет текста в hero секции - делаем темнее */
-    .hero-subtitle,
-    .hero-description {
-        color: var(--dark-color);
+    .situation-buttons {
+        grid-template-columns: 1fr;
     }
-    
-    /* Улучшаем видимость в contact секции */
-    .contact-intro {
-        font-size: 1.2rem;
-        color: white;
-        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-    }
-    
-    .contact-item {
-        color: rgba(255, 255, 255, 0.95);
-        font-size: 1rem;
-    }
-    
-    .whatsapp-description {
-        color: rgba(255, 255, 255, 0.95);
-        font-size: 1rem;
-    }
-    
-    /* Улучшаем контраст в whatsapp контейнере */
-    .whatsapp-container {
-        background: linear-gradient(135deg, rgba(37, 211, 102, 0.15) 0%, rgba(18, 140, 126, 0.15) 100%);
-        border-color: rgba(37, 211, 102, 0.4);
-    }
-    
-    /* Исправляем навигацию */
+}
+
+@media (max-width: 768px) {
     .nav-links {
         position: fixed;
         top: 80px;
@@ -1509,8 +1506,6 @@ ul {
         padding: 18px 0;
         border-bottom: 1px solid var(--light-gray);
         width: 100%;
-        font-size: 1.1rem;
-        text-align: center;
     }
     
     .nav-link:last-child {
@@ -1521,44 +1516,34 @@ ul {
         display: block;
     }
     
-    /* Уменьшаем отступы на мобильных */
     .hero {
-        padding: 150px 0 70px;
+        padding: 160px 0 70px;
     }
     
     .hero .motto {
-        font-size: 2.2rem;
-        line-height: 1;
+        font-size: 2.4rem;
     }
     
-    /* Исправляем кнопки */
-    .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 15px;
+    .hero-title {
+        font-size: 1.9rem;
     }
     
-    .btn {
-        width: 100%;
-        padding: 16px 24px;
+    .hero-subtitle {
         font-size: 1.1rem;
     }
     
-    /* Уменьшаем другие секции */
-    .section-title {
-        font-size: 1.6rem;
-        margin-bottom: 2.5rem;
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
     }
     
-    .motto {
-        font-size: 2.2rem;
-        line-height: 1.1;
+    .section-title {
+        font-size: 1.6rem;
     }
     
     .process-steps {
         flex-direction: column;
         align-items: center;
-        gap: 50px;
     }
     
     .process-step {
@@ -1567,10 +1552,9 @@ ul {
     }
     
     .contact .motto {
-        font-size: 1.8rem;
+        font-size: 2rem;
     }
     
-    /* Исправляем футер */
     .footer-content {
         flex-direction: column;
         text-align: center;
@@ -1598,7 +1582,6 @@ ul {
         justify-content: center;
     }
     
-    /* Исправляем service selector */
     .situation-buttons {
         grid-template-columns: 1fr;
     }
@@ -1618,54 +1601,73 @@ ul {
 }
 
 @media (max-width: 576px) {
-    /* Дополнительные исправления для очень маленьких экранов */
     .container {
         padding: 0 15px;
     }
     
+    .logo-can {
+        padding: 8px;
+    }
+    
+    .can-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 1.3rem;
+    }
+    
+    .logo-text h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero .motto {
+        font-size: 2rem;
+    }
+    
     .hero-title {
-        font-size: 1.6rem;
-        line-height: 1.3;
+        font-size: 1.7rem;
     }
     
     .hero-subtitle {
         font-size: 1rem;
-        line-height: 1.4;
-    }
-    
-    .hero .motto {
-        font-size: 1.9rem;
     }
     
     .section-title {
-        font-size: 1.4rem;
-        margin-bottom: 2rem;
-    }
-    
-    .motto {
-        font-size: 1.8rem;
+        font-size: 1.5rem;
     }
     
     .image-placeholder {
-        height: 250px;
+        height: 280px;
         padding: 20px;
     }
     
     .image-placeholder i {
-        font-size: 3rem;
+        font-size: 3.5rem;
     }
     
-    .image-placeholder p {
-        font-size: 1.1rem;
+    .btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .language-toggle {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .current-lang {
+        min-width: 20px;
     }
     
     .contact .motto {
-        font-size: 1.6rem;
+        font-size: 1.8rem;
     }
     
-    .contact-intro {
-        font-size: 1.1rem;
-        line-height: 1.3;
+    .motto {
+        font-size: 2.2rem;
     }
     
     .whatsapp-container {
@@ -1674,6 +1676,15 @@ ul {
     
     .service-selector {
         padding: 25px 20px;
+    }
+    
+    .situation-btn {
+        min-height: 110px;
+        padding: 15px 10px;
+    }
+    
+    .situation-btn span {
+        font-size: 1rem;
     }
     
     .whatsapp-btn {
@@ -1687,38 +1698,83 @@ ul {
     }
 }
 
-/* Исправляем проблему с логотипом на мобильных */
-@media (max-width: 768px) {
-    .logo-text h1 {
-        font-size: 1.4rem;
-    }
-    
-    .can-letter {
-        width: 30px;
-        height: 30px;
-        font-size: 1.2rem;
-    }
-    
-    .full-name {
-        font-size: 0.7rem;
-    }
-}
-
-/* Фикс для очень длинных слов */
+/* ========== ТОЛЬКО ИСПРАВЛЕНИЕ ВЫЛЕЗАЮЩЕГО ТЕКСТА ========== */
 @media (max-width: 768px) {
     .hero-title,
     .hero-subtitle,
     .hero-description,
-    .section-title,
-    .motto,
+    .hero-info,
     .contact-intro,
-    .whatsapp-description,
-    .service-card,
-    .about-intro,
-    .about-desc,
-    .about-mission {
-        word-wrap: break-word;
+    .contact-item,
+    .whatsapp-description {
+        word-break: break-word;
         overflow-wrap: break-word;
         hyphens: auto;
+    }
+}
+
+/* ========== ТОЛЬКО ИСПРАВЛЕНИЕ ЦВЕТА НА МОБИЛЬНЫХ ========== */
+@media (max-width: 768px) {
+    /* Улучшаем контраст в секции контактов */
+    .contact .motto {
+        color: white;
+        text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    }
+    
+    .contact-intro {
+        color: white;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    }
+    
+    .contact-item {
+        color: rgba(255, 255, 255, 0.95);
+    }
+    
+    .whatsapp-description {
+        color: rgba(255, 255, 255, 0.95);
+    }
+    
+    .whatsapp-note {
+        color: rgba(255, 255, 255, 0.8);
+    }
+    
+    /* Улучшаем видимость в hero секции */
+    .hero-subtitle {
+        color: var(--gray-color);
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 15px;
+        border-radius: var(--border-radius-sm);
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-description {
+        color: var(--dark-color);
+        font-weight: 600;
+    }
+}
+
+/* ========== ФИНАЛЬНЫЕ МИКРО-ИСПРАВЛЕНИЯ ========== */
+@media (max-width: 768px) {
+    .hero-title {
+        line-height: 1.2;
+        margin-bottom: 1.2rem;
+    }
+    
+    .hero-subtitle {
+        line-height: 1.5;
+        margin-bottom: 1.2rem;
+    }
+    
+    .hero-description {
+        line-height: 1.5;
+    }
+    
+    .hero-info {
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 15px;
+    }
+    
+    .info-item {
+        flex-wrap: wrap;
     }
 }
