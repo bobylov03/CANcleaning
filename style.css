@@ -2367,7 +2367,9 @@ ul {
         font-size: 0.8rem;
         padding: 10px 15px;
     }
-    
+    .menu-toggle{
+        margin-left: 40px;
+    }
     .footer .motto {
         font-size: 1.3rem;
     }
